@@ -2,7 +2,7 @@
 
 A command-line Python script for performing basic preprocessing operations on DNA sequencing reads stored in **FASTA** or **FASTQ** files.
 
-This project was developed as an academic assignment for the *Programming in Bioinformatics* course at the Universitat Autònoma de Barcelona (UAB).
+This project was developed as an academic assignment for the *Programming in Bioinformatics* course at the Universitat Autònoma de Barcelona (UAB). The following diagrams provide a visual representation of the bioinformatics workflows, processing pipelines and validation procedures developed as part of this project.
 
 ## Overview
 
@@ -140,8 +140,5 @@ If a validation or runtime error is detected, the script prints an explanatory m
     └── 04-trimming-pipeline.png
 ```
 
-## Academic context
 
-Academic assignment for the *Programming in Bioinformatics* course, Universitat Autònoma de Barcelona (UAB).
 
-The workflow diagrams included in this README were taken from the accompanying project tutorial/documentation.
