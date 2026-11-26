@@ -1,8 +1,6 @@
 # FASTA/FASTQ Bioinformatics Processor
 
-A command-line Python script for performing basic preprocessing operations on DNA sequencing reads stored in **FASTA** or **FASTQ** files.
-
-This project was developed as an academic assignment for the *Programming in Bioinformatics* course at the Universitat Autònoma de Barcelona (UAB). The following diagrams provide a visual representation of the bioinformatics workflows, processing pipelines and validation procedures developed as part of this project.
+This project implements a command-line tool for preprocessing DNA sequencing data. It provides several operations for manipulating FASTA and FASTQ files, with input validation and sequence-processing workflows designed to ensure reliable results.
 
 ## Overview
 
@@ -139,6 +137,6 @@ If a validation or runtime error is detected, the script prints an explanatory m
     ├── 03-reverse-complement-pipeline.png
     └── 04-trimming-pipeline.png
 ```
+## Project context
 
-
-
+This project was developed as an academic assignment for the *Programming in Bioinformatics* course at the Universitat Autònoma de Barcelona (UAB). The following diagrams provide a visual representation of the bioinformatics workflows, processing pipelines and validation procedures developed as part of this project.
