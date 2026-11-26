@@ -18,7 +18,7 @@ For FASTQ files, the corresponding quality strings are also transformed so that 
 
 ## Workflow
 
-![Overview of the processing workflow](assets/01-overview-workflow.png)
+![Overview of the processing workflow](01-overview-workflow.png)
 
 ## Features
 
@@ -98,13 +98,13 @@ The examples use FASTQ files, but the same commands can be used with FASTA files
 
 The script uses a base-pairing dictionary (`A ↔ T`, `C ↔ G`, `N ↔ N`) to generate the reverse complement. For FASTQ records, the quality string is reversed as well.
 
-![Reverse-complement processing pipeline](assets/03-reverse-complement-pipeline.png)
+![Reverse-complement processing pipeline](03-reverse-complement-pipeline.png)
 
 ### 2. Hard trimming
 
 The `--trim-left` and `--trim-right` parameters define how many bases are removed from each end. The same positions are removed from the FASTQ quality string. The terminal summary reports base composition before and after trimming.
 
-![Trimming processing pipeline](assets/04-trimming-pipeline.png)
+![Trimming processing pipeline](04-trimming-pipeline.png)
 
 ### 3. Adaptor removal
 
@@ -125,7 +125,7 @@ The script checks that:
 
 If a validation or runtime error is detected, the script prints an explanatory message and exits with a non-zero status.
 
-![Input and output format validation](assets/02-format-validation.png)
+![Input and output format validation](02-format-validation.png)
 
 ## Project structure
 
